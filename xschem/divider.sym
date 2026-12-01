@@ -9,27 +9,39 @@ V {}
 S {}
 F {}
 E {}
-L 7 -80 0 -60 0 {}
-L 4 60 0 80 0 {}
+L 7 -160 0 -140 0 {}
+L 4 140 0 160 0 {}
+L 7 -120 -60 -120 -40 {}
+L 7 -80 -60 -80 -40 {}
 L 7 -40 -60 -40 -40 {}
 L 7 0 -60 0 -40 {}
 L 7 40 -60 40 -40 {}
+L 7 80 -60 80 -40 {}
+L 7 120 -60 120 -40 {}
 L 7 -20 40 -20 60 {}
 L 7 20 40 20 60 {}
-B 5 -82.5 -2.5 -77.5 2.5 {name=VOUT dir=inout sim_pinnumber=1}
+B 5 -162.5 -2.5 -157.5 2.5 {name=VOUT dir=inout sim_pinnumber=1}
 B 5 -22.5 57.5 -17.5 62.5 {name=VSS dir=inout sim_pinnumber=2}
-B 5 -42.5 -62.5 -37.5 -57.5 {name=TUBC dir=inout sim_pinnumber=3}
-B 5 -2.5 -62.5 2.5 -57.5 {name=TUBB dir=inout sim_pinnumber=4}
-B 5 37.5 -62.5 42.5 -57.5 {name=TUBA dir=inout sim_pinnumber=5}
-B 5 17.5 57.5 22.5 62.5 {name=BOT dir=inout sim_pinnumber=6}
-B 5 77.5 -2.5 82.5 2.5 {name=TAP dir=out sim_pinnumber=7}
-P 4 5 60 -40 -60 -40 -60 40 60 40 60 -40 {}
+B 5 -122.5 -62.5 -117.5 -57.5 {name=TUBF dir=inout sim_pinnumber=3}
+B 5 -82.5 -62.5 -77.5 -57.5 {name=TUBE dir=inout sim_pinnumber=4}
+B 5 -42.5 -62.5 -37.5 -57.5 {name=TUBD dir=inout sim_pinnumber=5}
+B 5 -2.5 -62.5 2.5 -57.5 {name=TUBT dir=inout sim_pinnumber=6}
+B 5 37.5 -62.5 42.5 -57.5 {name=TUBC dir=inout sim_pinnumber=7}
+B 5 77.5 -62.5 82.5 -57.5 {name=TUBB dir=inout sim_pinnumber=8}
+B 5 117.5 -62.5 122.5 -57.5 {name=TUBA dir=inout sim_pinnumber=9}
+B 5 17.5 57.5 22.5 62.5 {name=BOT dir=inout sim_pinnumber=10}
+B 5 157.5 -2.5 162.5 2.5 {name=TAP dir=out sim_pinnumber=11}
+P 4 5 140 -40 -140 -40 -140 40 140 40 140 -40 {}
 T {@symname} 0 0 0 0 0.2 0.2 {hcenter=1 vcenter=1}
-T {@name} 65 -52 0 0 0.2 0.2 {}
-T {VOUT} -55 -4 0 0 0.2 0.2 {}
-T {TAP} 55 -4 0 1 0.2 0.2 {}
-T {TUBC} -40 -39 0 0 0.2 0.2 {hcenter=1}
-T {TUBB} 0 -39 0 0 0.2 0.2 {hcenter=1}
-T {TUBA} 40 -39 0 0 0.2 0.2 {hcenter=1}
+T {@name} 145 -52 0 0 0.2 0.2 {}
+T {VOUT} -135 -4 0 0 0.2 0.2 {}
+T {TAP} 135 -4 0 1 0.2 0.2 {}
+T {TUBF} -120 -39 0 0 0.2 0.2 {hcenter=1}
+T {TUBE} -80 -39 0 0 0.2 0.2 {hcenter=1}
+T {TUBD} -40 -39 0 0 0.2 0.2 {hcenter=1}
+T {TUBT} 0 -39 0 0 0.2 0.2 {hcenter=1}
+T {TUBC} 40 -39 0 0 0.2 0.2 {hcenter=1}
+T {TUBB} 80 -39 0 0 0.2 0.2 {hcenter=1}
+T {TUBA} 120 -39 0 0 0.2 0.2 {hcenter=1}
 T {VSS} -20 26.5 0 0 0.2 0.2 {hcenter=1}
 T {BOT} 20 26.5 0 0 0.2 0.2 {hcenter=1}

@@ -121,7 +121,7 @@ C {lab_wire.sym} 300 -190 0 1 {name=p4 sig_type=std_logic lab=vss}
 C {ipin.sym} 120 -240 0 0 {name=p5 lab=in sim_pinnumber=1}
 C {gf180mcu_fd_pr/pfet_06v0.sym} 400 -290 0 0 {name=PDA2b
 L=1.5u
-W=1.8u
+W=2.34u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -135,7 +135,7 @@ spiceprefix=X
 }
 C {gf180mcu_fd_pr/nfet_06v0.sym} 400 -190 0 0 {name=NDA2b
 L=1.5u
-W=0.6u
+W=0.80u
 nf=1
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -229,9 +229,9 @@ model=pfet_06v0
 spiceprefix=X
 }
 C {gf180mcu_fd_pr/nfet_06v0.sym} 1260 -190 0 0 {name=QFNA2
-L=1.05u
-W=1.0u
-nf=1
+L=0.7u
+W=3.0u
+nf=2
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
 pd="'2*int((nf+1)/2) * (W/nf + 0.18u)'"
@@ -247,3 +247,22 @@ C {lab_wire.sym} 1340 -190 0 1 {name=p18 sig_type=std_logic lab=vss}
 C {opin.sym} 1400 -240 0 0 {name=p19 lab=ck sim_pinnumber=3}
 C {lab_wire.sym} 1200 -290 0 0 {name=p20 sig_type=std_logic lab=hpA}
 C {lab_wire.sym} 1200 -190 0 0 {name=p21 sig_type=std_logic lab=hnA}
+T {Latch-up guard} 1500 -110 0 0 0.4 0.4 {}
+N 1520 -300 1520 -280 {lab=vaa}
+N 1640 -300 1640 -280 {lab=vaa}
+N 1520 -300 1680 -300 {lab=vaa}
+N 1520 -220 1520 -200 {lab=vss}
+N 1640 -220 1640 -200 {lab=vss}
+N 1520 -200 1680 -200 {lab=vss}
+C {gf180mcu_fd_pr/diode_nd2ps_06v0.sym} 1520 -250 2 0 {name=DGRA2
+model=diode_nd2ps_06v0
+r_w=3.99381u
+r_l=0.70619u
+m=1}
+C {gf180mcu_fd_pr/diode_nd2ps_06v0.sym} 1640 -250 2 0 {name=DGLA2
+model=diode_nd2ps_06v0
+r_w=4.02873u
+r_l=0.81127u
+m=1}
+C {lab_wire.sym} 1680 -300 0 1 {name=p22 sig_type=std_logic lab=vaa}
+C {lab_wire.sym} 1680 -200 0 1 {name=p23 sig_type=std_logic lab=vss}
