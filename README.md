@@ -3,39 +3,14 @@
 # High-Voltage Charge Pump (Tiny Tapeout GF 26c)
 
 Analog project `tt_um_oji_charge_pump` for the [Tiny Tapeout GF 26c](https://app.tinytapeout.com/shuttles/ttgf26c)
-shuttle (GF180MCU), 2x2 tiles with VAPWR, 2 analog pins: an on-chip high-voltage charge pump (simulated up to
-~70 V, on chip only) with a breakdown test structure. `ua[0]` is the test structure's metered guard ring, `ua[1]`
-the output divider's tap.
+shuttle (GF180MCU), 2x2 tiles with VAPWR and 3 analog pins. It measures the breakdown voltage of GF180MCU's deep
+N-well to substrate junction. An on-chip charge pump makes the high voltage (simulated open loop: about 70 V typical
+at VAPWR 5 V); it stays on chip, and a 48:1 divider brings it out on `ua[0]`.
 
-- [Read the documentation for project](docs/info.md)
+- [Read the datasheet](docs/info.md)
 
-## What is Tiny Tapeout?
+## About Tiny Tapeout
 
-Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get your digital designs manufactured on a real chip.
-
-To learn more and get started, visit https://tinytapeout.com.
-
-## Analog projects
-
-For specifications and instructions, see the [analog specs page](https://tinytapeout.com/specs/analog/).
-
-## Enable GitHub actions to build the results page
-
-- [Enabling GitHub Pages](https://tinytapeout.com/faq/#my-github-action-is-failing-on-the-pages-part)
-
-## Resources
-
-- [FAQ](https://tinytapeout.com/faq/)
-- [Digital design lessons](https://tinytapeout.com/digital_design/)
-- [Learn how semiconductors work](https://tinytapeout.com/siliwiz/)
-- [Join the community](https://tinytapeout.com/discord)
-
-## What next?
-
-- [Submit your design to the next shuttle](https://app.tinytapeout.com/).
-- Edit [this README](README.md) and explain your design, how it works, and how to test it.
-- Share your project on your social network of choice:
-  - LinkedIn [#tinytapeout](https://www.linkedin.com/search/results/content/?keywords=%23tinytapeout) [@TinyTapeout](https://www.linkedin.com/company/100708654/)
-  - Mastodon [#tinytapeout](https://chaos.social/tags/tinytapeout) [@matthewvenn](https://chaos.social/@matthewvenn)
-  - X (formerly Twitter) [#tinytapeout](https://twitter.com/hashtag/tinytapeout) [@tinytapeout](https://twitter.com/tinytapeout)
-  - Bluesky [@tinytapeout.com](https://bsky.app/profile/tinytapeout.com)
+Tiny Tapeout is an educational project that aims to make it easier and cheaper than ever to get digital and analog
+designs manufactured on a real chip. To learn more, visit https://tinytapeout.com. For analog projects, see the
+[analog specs page](https://tinytapeout.com/specs/analog/).
